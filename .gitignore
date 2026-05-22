@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tableau temp files
+*.tde
+*.hyper
+.tableau/
+
+# Large data extracts (commit the CSV, not binary extracts)
+*.tdsx
